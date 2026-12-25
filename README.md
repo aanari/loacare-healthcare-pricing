@@ -1,5 +1,7 @@
 # Loa Healthcare Pricing MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aanari-loacare-healthcare-pricing-2fdab841/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aanari-loacare-healthcare-pricing-2fdab841)
+
 Loa's hosted Model Context Protocol server gives MCP-capable assistants access to source-labeled healthcare pricing, CPT and HCPCS code search, U.S. provider and hospital discovery, and Loa entity profiles.
 
 - [Live MCP documentation](https://www.loacare.com/mcp)
